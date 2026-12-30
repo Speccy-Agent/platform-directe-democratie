@@ -19,7 +19,7 @@ bibliotheek. De API heeft **geen npm-dependencies**, dus er is niets te
 installeren in `api/`.
 
 ```bash
-git clone <repo-url> platform-directe-democratie && cd comotie-open
+git clone <repo-url> platform-directe-democratie && cd platform-directe-democratie
 cp .env.example api/.env
 node api/src/server.js
 cd app && npm ci --legacy-peer-deps && npm run dev
