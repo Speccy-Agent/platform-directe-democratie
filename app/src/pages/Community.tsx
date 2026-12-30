@@ -235,6 +235,28 @@ const Community = () => {
         )}
       </section>
 
+      {/* Uitleg: forken in een minuut */}
+      <section className="mx-auto max-w-[1240px] px-6 pb-2">
+        <div className="rounded-2xl border border-rule bg-surface p-6">
+          <h2 className="font-display text-xl font-bold text-ink">Forken in één minuut</h2>
+          <p className="mt-2 text-sm leading-relaxed text-ink2">
+            Wat forken is, en hoe je je eigen versie begint.
+          </p>
+          <div className="mt-4 overflow-hidden rounded-[18px] border border-rule bg-ink">
+            <video
+              className="aspect-video w-full"
+              controls
+              playsInline
+              preload="metadata"
+              poster="/media/comotie-fork-poster.jpg"
+            >
+              <source src="/media/comotie-fork.mp4" type="video/mp4" />
+              Je browser kan deze video niet afspelen.
+            </video>
+          </div>
+        </div>
+      </section>
+
       {/* Open code: forken */}
       <section className="mx-auto max-w-[1240px] px-6 pb-14">
         <div className="rounded-2xl border border-rule bg-surface p-6">
