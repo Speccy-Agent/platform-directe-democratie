@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { AlertCircle, Lightbulb, Users, ArrowRight, Info } from 'lucide-react'
+import { AlertCircle, Lightbulb, Users, ArrowRight, Info, GitBranch } from 'lucide-react'
 import SEO from '@/components/SEO'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
@@ -126,6 +126,56 @@ const Community = () => {
               />
             </PolderStatStrip>
           )}
+        </div>
+      </section>
+
+      {/* Open code: forken */}
+      <section className="mx-auto max-w-[1240px] px-6 pt-8">
+        <div className="rounded-2xl border border-rule bg-surface p-6">
+          <div className="flex items-start gap-4">
+            <div className="mt-0.5 shrink-0 rounded-full bg-surface2 p-2 text-petrol">
+              <GitBranch className="h-5 w-5" />
+            </div>
+            <div className="min-w-0">
+              <h2 className="font-display text-xl font-bold text-ink">
+                De code is open: je kunt {brand.name} forken
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-ink2">
+                De code, het schema en de documentatie staan op GitHub. Download ze, zet je eigen
+                versie op en geef die je eigen naam: de repo is gemaakt om te forken.
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-ink2">
+                Ben je het niet eens met een besluit van de community, of met de koers die de
+                eigenaar in deze beginfase vaart? Dan hoef je geen toestemming te vragen. Je begint
+                je eigen versie, met je eigen regels en je eigen community. Niemand houdt je tegen.
+              </p>
+              <ul className="mt-3 space-y-1 text-sm text-ink2">
+                <li>
+                  &middot; De repo en de README:{' '}
+                  <a
+                    className="text-petrol underline"
+                    href="https://github.com/Speccy-Agent/platform-directe-democratie"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    github.com/Speccy-Agent/platform-directe-democratie
+                  </a>
+                </li>
+                <li>
+                  &middot; Starten in twee stappen: <code>cp .env.example api/.env</code>, dan{' '}
+                  <code>node api/src/server.js</code>.
+                </li>
+                <li>
+                  &middot; Eigen moties: <code>docs/DATA.md</code> beschrijft het datacontract en het
+                  importscript.
+                </li>
+                <li>
+                  &middot; Licentie: AGPL-3.0. Gebruiken, aanpassen en zelf hosten mag; host je het
+                  publiek, dan publiceer je je wijzigingen.
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
