@@ -1,12 +1,12 @@
-# CoMotie
+# Platform directe democratie
 
-CoMotie is een platform dat gemeentelijke moties verzamelt en publiek
-inzichtelijk maakt. Je zoekt niet op woorden maar op onderwerp: elke motie krijgt
-één hoofdbeleidsveld en de volledige lijst beleidsvelden daarnaast, zodat een
-onderwerp als "Bouwen en wonen" alle moties oplevert die er echt over gaan.
-Bezoekers kunnen stemmen, reageren en een motie ondertekenen, en de site
-toont de status van een motie (ingediend, aangenomen, verworpen) met de
-bron erbij.
+Deze repository bevat **CoMotie**, een platform dat gemeentelijke moties
+verzamelt en publiek inzichtelijk maakt. Je zoekt niet op woorden maar op
+onderwerp: elke motie krijgt één hoofdbeleidsveld en de volledige lijst
+beleidsvelden daarnaast, zodat een onderwerp als "Bouwen en wonen" alle moties
+oplevert die er echt over gaan. Bezoekers kunnen stemmen, reageren en een
+motie ondertekenen, en de site toont de status van een motie (ingediend,
+aangenomen, verworpen) met de bron erbij.
 
 Deze repository is de publieke versie: de code, het schema en de
 documentatie, zonder de gegevens en zonder de ophaalautomatisering. Een fork
@@ -19,7 +19,7 @@ bibliotheek. De API heeft **geen npm-dependencies**, dus er is niets te
 installeren in `api/`.
 
 ```bash
-git clone <repo-url> comotie-open && cd comotie-open
+git clone <repo-url> platform-directe-democratie && cd comotie-open
 cp .env.example api/.env
 node api/src/server.js
 cd app && npm ci --legacy-peer-deps && npm run dev
