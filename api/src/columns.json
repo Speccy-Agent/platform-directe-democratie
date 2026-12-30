@@ -1,0 +1,1638 @@
+{
+  "comment_downvotes": {
+    "comment_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "comment_upvotes": {
+    "comment_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "motion_attachments": {
+    "file_size": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": true,
+      "json": false
+    },
+    "file_type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "file_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "filename": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "motion_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "uploaded_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "motion_comments": {
+    "comment_text": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "downvotes": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "motion_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "parent_comment_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "updated_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "upvotes": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "motion_signatures": {
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "motion_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "requires_physical_validation": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "signature_valid": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "signed_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "motion_votes": {
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "motion_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "vote_type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    }
+  },
+  "motions": {
+    "author": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "category": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "council_member_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "days_remaining": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "deadline_date": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "full_description": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "gemeente": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "is_draft": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "participant_count": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": true,
+      "json": false
+    },
+    "party_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "reaction_count": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": true,
+      "json": false
+    },
+    "required_signatures": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": true,
+      "json": false
+    },
+    "short_description": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "simplified_description": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "slug": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "submission_date": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "submitter_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "title": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "updated_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "video_type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "video_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "voting_enabled": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "policy_fields": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    }
+  },
+  "notifications": {
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "message": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "metadata": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": true
+    },
+    "read_status": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "related_comment_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "related_motion_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "related_user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "title": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "updated_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "profiles": {
+    "account_status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "account_type_description": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "address_sharing_consent": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "avatar_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "bio": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "bio_updated_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "blocked_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "blocked_reason": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "bluesky_handle": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "city": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "date_of_birth": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "display_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "display_name_updated_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "full_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "gemeente": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "gemeente_changed_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "is_admin": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "last_motion_submission_reset": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "linkedin_handle": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "linkedin_profile_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "linkedin_verified": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "mastodon_handle": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "motion_submissions_this_month": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": true,
+      "json": false
+    },
+    "nickname": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "notification_preferences": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": true
+    },
+    "party_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "phone_number": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "phone_verified": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "postal_code": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "privacy_settings": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": true
+    },
+    "profile_completed": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "profile_slug": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "street_address": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "terms_accepted": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "twitter_handle": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "updated_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_role": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "username": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "verification_document_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "verification_email_sent_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "verification_status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    }
+  },
+  "site_images": {
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "display_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "file_path": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "file_size": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": true,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "image_type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "is_active": {
+      "sql": "INTEGER",
+      "bool": true,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "mime_type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "updated_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "uploaded_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "uploaded_by": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    }
+  },
+  "user_activities": {
+    "activity_description": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "activity_type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "metadata": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": true
+    },
+    "related_comment_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "related_motion_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "motion_takeups": {
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "motion_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "party_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "council_member_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    }
+  },
+  "gemeente_moties": {
+    "notubiz_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "gemeente_slug": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "gemeente": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "title": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "motion_date": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "motion_type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "indiener": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "medeondertekenaars": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "portefeuillehouder": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "beleidsveld": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "toelichting": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "nummer": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "partij": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "commissie": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "main_document_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "main_document_name": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "answer_document_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "bron": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "stem_voor": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "stem_tegen": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "stem_onthouden": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "aantal_stemmen": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "document_text": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "document_text_status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "simple_description": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "simple_status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "motion_datum": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "policy_field": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "status_bron": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "raadsvergaderingsdatum": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "gemeenten": {
+    "slug": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "gemeente": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "aantal": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "org_id": {
+      "sql": "REAL",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "laatste_crawl": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "dao_comment_votes": {
+    "comment_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "richting": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "dao_comments": {
+    "body": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "idee_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "parent_comment_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "role": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    }
+  },
+  "dao_events": {
+    "actor_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "data": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "idee_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "type": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "dao_idee_votes": {
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "idee_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "keuze": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "dao_ideeen": {
+    "aantal_onthouden": {
+      "sql": "INTEGER",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "aantal_tegen": {
+      "sql": "INTEGER",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "aantal_voor": {
+      "sql": "INTEGER",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "agent_taak_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "body": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "deadline": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "drempel_pct": {
+      "sql": "INTEGER",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "gesloten_op": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "implementatie_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "quorum": {
+      "sql": "INTEGER",
+      "bool": false,
+      "number": true,
+      "nullable": false,
+      "json": false
+    },
+    "status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "titel": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "user_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  },
+  "dao_taken": {
+    "afgerond_op": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "assignee": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "created_at": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "idee_id": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "live_url": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "omschrijving": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": true,
+      "json": false
+    },
+    "status": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    },
+    "titel": {
+      "sql": "TEXT",
+      "bool": false,
+      "number": false,
+      "nullable": false,
+      "json": false
+    }
+  }
+}

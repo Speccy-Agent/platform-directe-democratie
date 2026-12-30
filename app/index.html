@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- DNS prefetch and preconnect for performance -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Ontwerp "04 - poldergroen": Outfit voor display, Inter voor body. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" />
+    
+    <title>__BRAND_NAME__ - Lokale Democratie Platform</title>
+    <meta name="description" content="Participeer in de lokale democratie. Bekijk, bespreek en stem op moties in jouw gemeente. Dien burgerinitiatieven in en maak je stem hoorbaar." />
+    <meta name="keywords" content="lokale democratie, gemeente, moties, burgerinitiatieven, participatie, stemmen, raad, politiek, Nederland" />
+    <meta name="author" content="__BRAND_NAME__" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="__BRAND_PUBLIC_URL__/" />
+
+    <!-- Performance optimizations -->
+    <link rel="preload" as="style" href="/src/index.css" />
+    <link rel="preload" as="image" href="/assets/hero-council-optimized.webp" fetchpriority="high" />
+    
+    <!-- Async CSS loading to prevent render blocking -->
+    <script>
+      // Function to load CSS asynchronously
+      function loadCSS(href) {
+        const link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = href;
+        link.media = 'print';
+        link.onload = function() { this.media = 'all'; };
+        document.head.appendChild(link);
+      }
+      
+      // Load fonts asynchronously if any
+      const fontPreloads = document.querySelectorAll('link[rel="preload"][as="font"]');
+      fontPreloads.forEach(font => {
+        font.setAttribute('crossorigin', 'anonymous');
+      });
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/lovable-uploads/4a1b0442-fcd0-4644-8126-4531fd3e08d7.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/lovable-uploads/4a1b0442-fcd0-4644-8126-4531fd3e08d7.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/lovable-uploads/4a1b0442-fcd0-4644-8126-4531fd3e08d7.png" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="__BRAND_NAME__ - Lokale Democratie Platform" />
+    <meta property="og:description" content="Participeer in de lokale democratie. Bekijk, bespreek en stem op moties in jouw gemeente. Dien burgerinitiatieven in en maak je stem hoorbaar." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="__BRAND_PUBLIC_URL__/lovable-uploads/46cf9322-8297-4186-8bf2-a9b51573e7e2.png?v=2" />
+    <meta property="og:url" content="__BRAND_PUBLIC_URL__/" />
+    <meta property="og:site_name" content="__BRAND_NAME__" />
+    <meta property="og:locale" content="nl_NL" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="__BRAND_NAME__ - Lokale Democratie Platform" />
+    <meta name="twitter:description" content="Participeer in de lokale democratie. Bekijk, bespreek en stem op moties in jouw gemeente. Dien burgerinitiatieven in en maak je stem hoorbaar." />
+    <meta name="twitter:image" content="__BRAND_PUBLIC_URL__/lovable-uploads/46cf9322-8297-4186-8bf2-a9b51573e7e2.png?v=2" />
+    <meta name="twitter:site" content="__BRAND_TWITTER__" />
+
+    <!-- Structured Data for Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "__BRAND_NAME__",
+      "description": "Lokale democratie platform voor Nederlandse gemeenten",
+      "url": "__BRAND_PUBLIC_URL__",
+      "logo": "__BRAND_PUBLIC_URL__/lovable-uploads/46cf9322-8297-4186-8bf2-a9b51573e7e2.png?v=2",
+      "foundingDate": "2024",
+      "sameAs": [],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Nederland"
+      },
+      "knowsAbout": [
+        "Lokale democratie",
+        "Gemeentelijke participatie",
+        "Burgerinitiatieven",
+        "Moties",
+        "Democratische participatie"
+      ]
+    }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

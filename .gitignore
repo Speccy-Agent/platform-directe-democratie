@@ -1,0 +1,27 @@
+# Runtime-data van de API: de SQLite-database, uploads en bijlagen.
+api/data/
+
+# Geheimhouding. .env.example hoort wel in de repo, de echte .env niet.
+.env
+api/.env
+app/.env
+app/.env.local
+app/.env.production
+
+# Build-output en dependencies.
+dist/
+app/dist/
+node_modules/
+app/node_modules/
+
+# Losse databasebestanden (ook de WAL- en shm-bestanden van SQLite).
+*.db
+*.db-wal
+*.db-shm
+
+# Python-cache van de schema-generator.
+__pycache__/
+*.pyc
+
+# Diversen.
+.DS_Store

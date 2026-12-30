@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# CoMotie - Lokale Democratie Platform
+Sitemap: https://comotie.nl/sitemap.xml
+
+# Disallow admin and auth pages
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /wachtwoord-reset/
+
+# Allow all motions and public pages
+Allow: /moties
+Allow: /motie/
+Allow: /profiel/

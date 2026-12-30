@@ -1,0 +1,374 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ontwerp "04 - poldergroen". De hex-waarden staan als commentaar bij elke
+   variabele, zodat het palet terug te lezen is zonder de HSL om te rekenen. */
+@layer base {
+  :root {
+    --paper: 160 20% 97.1%;        /* #F6F9F8 */
+    --petrol: 189.1 71.9% 25.1%;   /* #12606E */
+    --petrol2: 189.6 74.3% 19.8%;  /* #0D4C58 */
+    /* Vulversie van het petrol: vlakken met witte tekst erop. */
+    --petrol-fill: 189.1 71.9% 25.1%;
+    --petrol-fill-hover: 189.6 74.3% 19.8%;
+    --donker: 190 73.2% 16.1%;     /* #0B3D47 */
+    --groen: 150.4 44.4% 33.1%;    /* #2F7A55 */
+    --groen-soft: 150.4 44.4% 33.1%; /* #2F7A55, tekstversie */
+    --surface: 0 0% 100%;         /* #FFFFFF */
+    --surface2: 158.2 24.4% 91.2%; /* #E3EEEA */
+    --ink: 189 41.7% 9.4%;         /* #0E1F22 */
+    --ink2: 188.9 17.2% 30.8%;     /* #41585C */
+    --ink3: 190.7 14.1% 38.8%;     /* #556C71 */
+    --rule: 161.3 21.6% 85.5%;     /* #D2E2DD */
+
+    --background: var(--paper);
+    --foreground: var(--ink);
+
+    --card: 0 0% 100%;
+    --card-foreground: var(--ink);
+
+    --popover: 0 0% 100%;
+    --popover-foreground: var(--ink);
+
+    --primary: var(--petrol);
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: var(--petrol2);
+
+    --secondary: var(--surface2);
+    --secondary-foreground: var(--ink);
+
+    --muted: var(--surface2);
+    --muted-foreground: var(--ink3);
+
+    --accent: var(--surface2);
+    --accent-foreground: var(--ink);
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: var(--rule);
+    --input: var(--rule);
+    --ring: var(--petrol);
+
+    --radius: 18px;
+
+    /* Hero-ink. De hero ligt op een foto en leest daarom niet tegen het
+       thema maar tegen het beeld. Deze waarden blijven daarom hetzelfde in
+       lichte en donkere modus, net als in het ontwerp "04 - poldergroen". */
+    --hero-eyebrow: 189 72% 19.6%;  /* #0E4B56 */
+    --hero-h1: 189 41.7% 9.4%;      /* #0E1F22 */
+    --hero-lead: 190 18% 25%;      /* #34474B */
+    --hero-surface: 0 0% 100%;      /* #FFFFFF */
+    --hero-rule: 161.3 21.6% 85.5%; /* #D2E2DD */
+  }
+
+  /* Donkere modus. Het ontwerppalet keert om: de vlakken worden neutraal
+     donker (dus minder dominant petrol), de tekst licht, en het petrol keert
+     terug als lichte accentkleur zodat `text-petrol` leesbaar blijft.
+     `--petrol` wordt hier dus een tekstkleur en geen vlakkleur; vlakken
+     gebruiken `--primary`. */
+  .dark {
+    /* Ontwerptokens */
+    --paper: 200 18% 7%;
+    --surface: 200 15% 10%;
+    --surface2: 200 12% 15%;
+    --ink: 150 15% 96%;
+    --ink2: 170 10% 78%;
+    --ink3: 175 8% 60%;
+    --rule: 200 10% 22%;
+    --petrol: 185 55% 62%;
+    --petrol2: 185 65% 78%;
+    --petrol-fill: 190 55% 24%;
+    --petrol-fill-hover: 191 58% 30%;
+    --donker: 200 25% 5%;
+    --groen: 150.4 44.4% 33.1%;
+    --groen-soft: 152 55% 58%;
+
+    /* shadcn-tokens */
+    --background: var(--paper);
+    --foreground: var(--ink);
+
+    --card: var(--surface);
+    --card-foreground: var(--ink);
+
+    --popover: var(--surface);
+    --popover-foreground: var(--ink);
+
+    --primary: 190 55% 24%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 191 58% 30%;
+
+    --secondary: var(--surface2);
+    --secondary-foreground: var(--ink);
+
+    --muted: var(--surface2);
+    --muted-foreground: var(--ink3);
+
+    --accent: var(--surface2);
+    --accent-foreground: var(--ink);
+
+    --destructive: 0 62.8% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: var(--rule);
+    --input: var(--rule);
+    --ring: var(--petrol);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Displayfont voor koppen, zoals in het ontwerp. */
+  h1, h2, h3, h4 {
+    font-family: 'Outfit', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Glassmorphism utility classes */
+@layer components {
+  /* De hero leest tegen een foto. De tekst heeft een eigen tint per blok
+     (donker waar de lucht licht is, licht waar de foto donker is), maar
+     zonder glow of rand: de letters staan scherp op het beeld. */
+
+  .glass-card {
+    @apply backdrop-blur-md bg-white/15 border border-white/20 shadow-2xl;
+  }
+  
+  .glass-light {
+    @apply backdrop-blur-sm bg-white/10 border border-white/15 shadow-xl;
+  }
+  
+  .glass-medium {
+    @apply backdrop-blur-md bg-white/20 border border-white/25 shadow-2xl;
+  }
+  
+  .glass-strong {
+    @apply backdrop-blur-lg bg-white/30 border border-white/30 shadow-2xl;
+  }
+  
+  .glass-dark {
+    @apply backdrop-blur-md bg-black/15 border border-black/20 shadow-2xl;
+  }
+}
+
+/* Modern micro-animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+  }
+}
+
+@keyframes bounce-subtle {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-3px);
+  }
+  60% {
+    transform: translateY(-2px);
+  }
+}
+
+/* Custom scroll animation for text overflow */
+@keyframes scroll-text {
+  0% { 
+    transform: translateY(0); 
+  }
+  25% { 
+    transform: translateY(-25%); 
+  }
+  75% { 
+    transform: translateY(-25%); 
+  }
+  100% { 
+    transform: translateY(0); 
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.4s ease-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.5s ease-out forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle 1s ease-in-out infinite;
+}
+
+.animate-scroll-text {
+  animation: scroll-text 4s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+.animate-scroll-text:hover {
+  animation-play-state: running;
+}
+
+/* Smooth gradient animations */
+@keyframes gradient-x {
+  0%, 100% {
+    background-size: 200% 200%;
+    background-position: left center;
+  }
+  50% {
+    background-size: 200% 200%;
+    background-position: right center;
+  }
+}
+
+.animate-gradient-x {
+  animation: gradient-x 3s ease infinite;
+}
+
+/* Enhanced hover effects */
+.group:hover .group-hover\:scale-110 {
+  transform: scale(1.1);
+}
+
+.group:hover .group-hover\:translate-x-1 {
+  transform: translateX(0.25rem);
+}
+
+/* Interactive hover effects */
+.hover-lift {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Staggered animations */
+.stagger-children > * {
+  animation-delay: calc(var(--stagger-delay, 0.1s) * var(--i, 0));
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Focus visible improvements */
+.focus-visible-enhanced:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px hsl(var(--background));
+}
+
+/* Dark mode improvements for forms. De velden volgen het ontwerppalet in
+   plaats van een losse blauwgrijze tint, zodat invoervelden bij de rest
+   van het donkere vlak passen. */
+.dark textarea,
+.dark input[type="text"],
+.dark input[type="email"],
+.dark input[type="password"] {
+  color: hsl(var(--ink)) !important;
+  background-color: hsl(var(--surface2)) !important;
+}
+
+.dark textarea::placeholder,
+.dark input::placeholder {
+  color: hsl(var(--ink3)) !important;
+}
+
+/* Live-ticker: doorlopende band. De track bevat twee identieke kopieën,
+   zodat de helft-verschuiving naadloos terugspringt. */
+@keyframes ticker-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.ticker-track {
+  animation: ticker-marquee var(--ticker-duur, 40s) linear infinite;
+  will-change: transform;
+}
+
+.ticker-viewport:hover .ticker-track,
+.ticker-viewport:focus-within .ticker-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+  .ticker-viewport {
+    overflow-x: auto;
+  }
+}

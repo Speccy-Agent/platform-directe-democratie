@@ -1,0 +1,1332 @@
+[
+ {
+  "slug": "aalsmeer",
+  "lat": 52.261043,
+  "lon": 4.759226
+ },
+ {
+  "slug": "aalten",
+  "lat": 51.914182,
+  "lon": 6.577399
+ },
+ {
+  "slug": "achtkarspelen",
+  "lat": 53.207517,
+  "lon": 6.150764
+ },
+ {
+  "slug": "alkmaar",
+  "lat": 52.63555,
+  "lon": 4.746051
+ },
+ {
+  "slug": "almelo",
+  "lat": 52.344552,
+  "lon": 6.657482
+ },
+ {
+  "slug": "alphen-chaam",
+  "lat": 51.509135,
+  "lon": 4.861589
+ },
+ {
+  "slug": "altena",
+  "lat": 51.77288,
+  "lon": 4.96473
+ },
+ {
+  "slug": "ameland",
+  "lat": 53.406347,
+  "lon": 5.74825
+ },
+ {
+  "slug": "amersfoort",
+  "lat": 52.156551,
+  "lon": 5.383518
+ },
+ {
+  "slug": "amstelveen",
+  "lat": 52.286218,
+  "lon": 4.852649
+ },
+ {
+  "slug": "amsterdam",
+  "lat": 52.367723,
+  "lon": 4.900283
+ },
+ {
+  "slug": "apeldoorn",
+  "lat": 52.217257,
+  "lon": 5.96407
+ },
+ {
+  "slug": "arnhem",
+  "lat": 51.979025,
+  "lon": 5.911193
+ },
+ {
+  "slug": "assen",
+  "lat": 52.997225,
+  "lon": 6.550646
+ },
+ {
+  "slug": "asten",
+  "lat": 51.386903,
+  "lon": 5.791447
+ },
+ {
+  "slug": "baarle-nassau",
+  "lat": 51.44314,
+  "lon": 4.930975
+ },
+ {
+  "slug": "baarn",
+  "lat": 52.210837,
+  "lon": 5.291647
+ },
+ {
+  "slug": "barendrecht",
+  "lat": 51.856847,
+  "lon": 4.538512
+ },
+ {
+  "slug": "barneveld",
+  "lat": 52.171507,
+  "lon": 5.645439
+ },
+ {
+  "slug": "beek",
+  "lat": 50.926877,
+  "lon": 5.810685
+ },
+ {
+  "slug": "beekdaelen",
+  "lat": 50.934496,
+  "lon": 5.888691
+ },
+ {
+  "slug": "beesel",
+  "lat": 51.269988,
+  "lon": 6.073402
+ },
+ {
+  "slug": "berg-en-dal",
+  "lat": 51.818121,
+  "lon": 5.920082
+ },
+ {
+  "slug": "bergeijk",
+  "lat": 51.32115,
+  "lon": 5.356943
+ },
+ {
+  "slug": "bergen-lb",
+  "lat": 51.435426,
+  "lon": 5.480597
+ },
+ {
+  "slug": "bergen-op-zoom",
+  "lat": 51.491604,
+  "lon": 4.292722
+ },
+ {
+  "slug": "berkelland",
+  "lat": 52.10152,
+  "lon": 6.618405
+ },
+ {
+  "slug": "bernheze",
+  "lat": 51.683533,
+  "lon": 5.521243
+ },
+ {
+  "slug": "best",
+  "lat": 51.512397,
+  "lon": 5.395661
+ },
+ {
+  "slug": "beuningen",
+  "lat": 51.858661,
+  "lon": 5.767357
+ },
+ {
+  "slug": "binnenmaas",
+  "lat": 51.793079,
+  "lon": 4.556255
+ },
+ {
+  "slug": "blaricum",
+  "lat": 52.272505,
+  "lon": 5.244138
+ },
+ {
+  "slug": "borne",
+  "lat": 52.312186,
+  "lon": 6.746432
+ },
+ {
+  "slug": "borsele",
+  "lat": 51.428911,
+  "lon": 3.835884
+ },
+ {
+  "slug": "boxtel",
+  "lat": 51.58906,
+  "lon": 5.315795
+ },
+ {
+  "slug": "breda",
+  "lat": 51.587471,
+  "lon": 4.783104
+ },
+ {
+  "slug": "brielle",
+  "lat": 51.901662,
+  "lon": 4.162629
+ },
+ {
+  "slug": "bronckhorst",
+  "lat": 52.052909,
+  "lon": 6.269275
+ },
+ {
+  "slug": "brummen",
+  "lat": 52.088635,
+  "lon": 6.147105
+ },
+ {
+  "slug": "brunssum",
+  "lat": 50.943821,
+  "lon": 5.974825
+ },
+ {
+  "slug": "bunnik",
+  "lat": 52.039152,
+  "lon": 5.22032
+ },
+ {
+  "slug": "bunschoten",
+  "lat": 52.243212,
+  "lon": 5.37399
+ },
+ {
+  "slug": "buren",
+  "lat": 51.929637,
+  "lon": 5.42
+ },
+ {
+  "slug": "capelle-aan-den-ijssel",
+  "lat": 51.930414,
+  "lon": 4.587883
+ },
+ {
+  "slug": "cuijk",
+  "lat": 51.729939,
+  "lon": 5.880046
+ },
+ {
+  "slug": "culemborg",
+  "lat": 51.957153,
+  "lon": 5.227735
+ },
+ {
+  "slug": "dantumadiel",
+  "lat": 53.291154,
+  "lon": 5.995377
+ },
+ {
+  "slug": "de-bilt",
+  "lat": 52.121738,
+  "lon": 5.196555
+ },
+ {
+  "slug": "de-fryske-marren",
+  "lat": 52.911845,
+  "lon": 5.713876
+ },
+ {
+  "slug": "de-ronde-venen",
+  "lat": 52.208044,
+  "lon": 4.865167
+ },
+ {
+  "slug": "delft",
+  "lat": 52.01028,
+  "lon": 4.3552
+ },
+ {
+  "slug": "den-haag",
+  "lat": 52.07743,
+  "lon": 4.31605
+ },
+ {
+  "slug": "deurne",
+  "lat": 51.428329,
+  "lon": 5.827965
+ },
+ {
+  "slug": "deventer",
+  "lat": 52.26949,
+  "lon": 6.236489
+ },
+ {
+  "slug": "diemen",
+  "lat": 52.335049,
+  "lon": 4.984284
+ },
+ {
+  "slug": "dijk-en-waard",
+  "lat": 52.682005,
+  "lon": 4.815163
+ },
+ {
+  "slug": "doesburg",
+  "lat": 52.01507,
+  "lon": 6.13361
+ },
+ {
+  "slug": "dongen",
+  "lat": 51.630511,
+  "lon": 4.93636
+ },
+ {
+  "slug": "drechterland",
+  "lat": 52.664858,
+  "lon": 5.176453
+ },
+ {
+  "slug": "drimmelen",
+  "lat": 51.697689,
+  "lon": 4.743934
+ },
+ {
+  "slug": "druten",
+  "lat": 51.888673,
+  "lon": 5.60458
+ },
+ {
+  "slug": "duiven",
+  "lat": 51.947022,
+  "lon": 6.023033
+ },
+ {
+  "slug": "echt-susteren",
+  "lat": 51.102562,
+  "lon": 5.871916
+ },
+ {
+  "slug": "ede",
+  "lat": 52.045579,
+  "lon": 5.674993
+ },
+ {
+  "slug": "eemnes",
+  "lat": 52.25337,
+  "lon": 5.260102
+ },
+ {
+  "slug": "eersel",
+  "lat": 51.393329,
+  "lon": 5.341353
+ },
+ {
+  "slug": "eindhoven",
+  "lat": 51.435426,
+  "lon": 5.480597
+ },
+ {
+  "slug": "elburg",
+  "lat": 52.415659,
+  "lon": 5.841322
+ },
+ {
+  "slug": "emmen",
+  "lat": 52.752866,
+  "lon": 6.952514
+ },
+ {
+  "slug": "enkhuizen",
+  "lat": 52.704054,
+  "lon": 5.294833
+ },
+ {
+  "slug": "enschede",
+  "lat": 52.223363,
+  "lon": 6.870596
+ },
+ {
+  "slug": "epe",
+  "lat": 52.349019,
+  "lon": 5.985744
+ },
+ {
+  "slug": "ermelo",
+  "lat": 52.301016,
+  "lon": 5.617389
+ },
+ {
+  "slug": "etten-leur",
+  "lat": 51.575937,
+  "lon": 4.643222
+ },
+ {
+  "slug": "geertruidenberg",
+  "lat": 51.696166,
+  "lon": 4.877844
+ },
+ {
+  "slug": "geldrop-mierlo",
+  "lat": 51.431823,
+  "lon": 5.59181
+ },
+ {
+  "slug": "gilze-en-rijen",
+  "lat": 51.545188,
+  "lon": 4.942869
+ },
+ {
+  "slug": "goeree-overflakkee",
+  "lat": 51.751286,
+  "lon": 4.13577
+ },
+ {
+  "slug": "goes",
+  "lat": 51.49928,
+  "lon": 3.88624
+ },
+ {
+  "slug": "goirle",
+  "lat": 51.505627,
+  "lon": 5.033774
+ },
+ {
+  "slug": "gorinchem",
+  "lat": 51.841216,
+  "lon": 4.981478
+ },
+ {
+  "slug": "gouda",
+  "lat": 52.011492,
+  "lon": 4.710609
+ },
+ {
+  "slug": "grave",
+  "lat": 51.75965,
+  "lon": 5.741112
+ },
+ {
+  "slug": "haaksbergen",
+  "lat": 52.15495,
+  "lon": 6.742356
+ },
+ {
+  "slug": "haaren",
+  "lat": 51.602256,
+  "lon": 5.227508
+ },
+ {
+  "slug": "haarlem",
+  "lat": 52.381379,
+  "lon": 4.635032
+ },
+ {
+  "slug": "haarlemmermeer",
+  "lat": 52.323842,
+  "lon": 4.715261
+ },
+ {
+  "slug": "hardenberg",
+  "lat": 52.57291,
+  "lon": 6.618618
+ },
+ {
+  "slug": "harderwijk",
+  "lat": 52.352059,
+  "lon": 5.622317
+ },
+ {
+  "slug": "harlingen",
+  "lat": 53.17521,
+  "lon": 5.4142
+ },
+ {
+  "slug": "hattem",
+  "lat": 52.477318,
+  "lon": 6.056001
+ },
+ {
+  "slug": "heemskerk",
+  "lat": 52.510118,
+  "lon": 4.635061
+ },
+ {
+  "slug": "heerde",
+  "lat": 52.40563,
+  "lon": 6.041398
+ },
+ {
+  "slug": "heerenveen",
+  "lat": 52.998474,
+  "lon": 5.923149
+ },
+ {
+  "slug": "heerlen",
+  "lat": 50.877524,
+  "lon": 5.981507
+ },
+ {
+  "slug": "heiloo",
+  "lat": 52.604592,
+  "lon": 4.712533
+ },
+ {
+  "slug": "hellendoorn",
+  "lat": 52.390463,
+  "lon": 6.451511
+ },
+ {
+  "slug": "helmond",
+  "lat": 51.479255,
+  "lon": 5.65701
+ },
+ {
+  "slug": "hendrik-ido-ambacht",
+  "lat": 51.845007,
+  "lon": 4.637121
+ },
+ {
+  "slug": "hengelo",
+  "lat": 52.265873,
+  "lon": 6.792405
+ },
+ {
+  "slug": "heumen",
+  "lat": 51.780845,
+  "lon": 5.850387
+ },
+ {
+  "slug": "hilvarenbeek",
+  "lat": 51.48493,
+  "lon": 5.13533
+ },
+ {
+  "slug": "hilversum",
+  "lat": 52.224137,
+  "lon": 5.17194
+ },
+ {
+  "slug": "hoeksche-waard",
+  "lat": 51.792862,
+  "lon": 4.553973
+ },
+ {
+  "slug": "hollands-kroon",
+  "lat": 52.875947,
+  "lon": 4.965505
+ },
+ {
+  "slug": "hoogeveen",
+  "lat": 52.726222,
+  "lon": 6.474772
+ },
+ {
+  "slug": "hoorn",
+  "lat": 52.655528,
+  "lon": 5.062884
+ },
+ {
+  "slug": "horst-aan-de-maas",
+  "lat": 51.454623,
+  "lon": 6.05209
+ },
+ {
+  "slug": "houten",
+  "lat": 52.008084,
+  "lon": 5.177688
+ },
+ {
+  "slug": "ijsselstein",
+  "lat": 52.017765,
+  "lon": 5.0403
+ },
+ {
+  "slug": "kaag-en-brasssem",
+  "lat": 52.193046,
+  "lon": 4.621637
+ },
+ {
+  "slug": "kampen",
+  "lat": 52.552664,
+  "lon": 5.912982
+ },
+ {
+  "slug": "katwijk",
+  "lat": 52.199636,
+  "lon": 4.413768
+ },
+ {
+  "slug": "kerkrade",
+  "lat": 50.874909,
+  "lon": 6.059385
+ },
+ {
+  "slug": "krimpen-aan-den-ijssel",
+  "lat": 51.92437,
+  "lon": 4.604606
+ },
+ {
+  "slug": "krimpenerwaard",
+  "lat": 51.955738,
+  "lon": 4.757851
+ },
+ {
+  "slug": "laarbeek",
+  "lat": 51.532293,
+  "lon": 5.612643
+ },
+ {
+  "slug": "landgraaf-ibabs",
+  "lat": 50.908085,
+  "lon": 6.02646
+ },
+ {
+  "slug": "landsmeer",
+  "lat": 52.432162,
+  "lon": 4.915158
+ },
+ {
+  "slug": "lansingerland",
+  "lat": 52.011028,
+  "lon": 4.507647
+ },
+ {
+  "slug": "laren",
+  "lat": 52.256589,
+  "lon": 5.225193
+ },
+ {
+  "slug": "leeuwarden",
+  "lat": 53.202277,
+  "lon": 5.790217
+ },
+ {
+  "slug": "leiden",
+  "lat": 52.158198,
+  "lon": 4.49118
+ },
+ {
+  "slug": "leidschendam-voorburg",
+  "lat": 52.092601,
+  "lon": 4.432125
+ },
+ {
+  "slug": "lelystad",
+  "lat": 52.515095,
+  "lon": 5.476891
+ },
+ {
+  "slug": "leudal",
+  "lat": 51.233915,
+  "lon": 5.895853
+ },
+ {
+  "slug": "leusden",
+  "lat": 52.12546,
+  "lon": 5.418922
+ },
+ {
+  "slug": "lingewaard",
+  "lat": 51.907434,
+  "lon": 5.943972
+ },
+ {
+  "slug": "lisse",
+  "lat": 52.258114,
+  "lon": 4.552585
+ },
+ {
+  "slug": "lochem",
+  "lat": 52.165074,
+  "lon": 6.415523
+ },
+ {
+  "slug": "loon-op-zand",
+  "lat": 51.641136,
+  "lon": 5.048668
+ },
+ {
+  "slug": "losser",
+  "lat": 52.300289,
+  "lon": 6.988104
+ },
+ {
+  "slug": "maasdriel",
+  "lat": 51.768907,
+  "lon": 5.323304
+ },
+ {
+  "slug": "maasgouw",
+  "lat": 51.157713,
+  "lon": 5.894547
+ },
+ {
+  "slug": "maashorst",
+  "lat": 51.695207,
+  "lon": 5.657494
+ },
+ {
+  "slug": "maassluis",
+  "lat": 51.927429,
+  "lon": 4.238892
+ },
+ {
+  "slug": "maastricht",
+  "lat": 50.857985,
+  "lon": 5.696988
+ },
+ {
+  "slug": "medemblik",
+  "lat": 52.790714,
+  "lon": 5.168623
+ },
+ {
+  "slug": "meerssen",
+  "lat": 50.884979,
+  "lon": 5.7539
+ },
+ {
+  "slug": "meierijstad",
+  "lat": 51.588447,
+  "lon": 5.51639
+ },
+ {
+  "slug": "meppel",
+  "lat": 52.72051,
+  "lon": 6.178571
+ },
+ {
+  "slug": "middelburg",
+  "lat": 51.497569,
+  "lon": 3.624331
+ },
+ {
+  "slug": "midden-groningen",
+  "lat": 53.184674,
+  "lon": 6.779573
+ },
+ {
+  "slug": "mill-en-st-hubert",
+  "lat": 51.686321,
+  "lon": 5.784115
+ },
+ {
+  "slug": "moerdijk",
+  "lat": 51.662772,
+  "lon": 4.525592
+ },
+ {
+  "slug": "molenlanden",
+  "lat": 51.891504,
+  "lon": 4.836503
+ },
+ {
+  "slug": "montferland",
+  "lat": 51.939045,
+  "lon": 6.12856
+ },
+ {
+  "slug": "montfoort",
+  "lat": 52.044982,
+  "lon": 4.950905
+ },
+ {
+  "slug": "mook-en-middelaar",
+  "lat": 51.748306,
+  "lon": 5.906406
+ },
+ {
+  "slug": "neder-betuwe",
+  "lat": 51.933774,
+  "lon": 5.629884
+ },
+ {
+  "slug": "nieuwegein",
+  "lat": 52.036715,
+  "lon": 5.083612
+ },
+ {
+  "slug": "nieuwkoop",
+  "lat": 52.167671,
+  "lon": 4.780364
+ },
+ {
+  "slug": "nijkerk",
+  "lat": 52.214854,
+  "lon": 5.478146
+ },
+ {
+  "slug": "nijmegen",
+  "lat": 51.842575,
+  "lon": 5.838961
+ },
+ {
+  "slug": "noardeast-fryslan",
+  "lat": 53.368158,
+  "lon": 5.9389
+ },
+ {
+  "slug": "noord-beveland",
+  "lat": 51.583333,
+  "lon": 3.733333
+ },
+ {
+  "slug": "noordenveld",
+  "lat": 53.094571,
+  "lon": 6.420973
+ },
+ {
+  "slug": "noordoostpolder",
+  "lat": 52.725882,
+  "lon": 5.704405
+ },
+ {
+  "slug": "noordwijk",
+  "lat": 52.23389,
+  "lon": 4.44878
+ },
+ {
+  "slug": "nuenen",
+  "lat": 51.469789,
+  "lon": 5.547519
+ },
+ {
+  "slug": "oirschot",
+  "lat": 51.488962,
+  "lon": 5.300595
+ },
+ {
+  "slug": "oisterwijk",
+  "lat": 51.581044,
+  "lon": 5.19804
+ },
+ {
+  "slug": "oldambt",
+  "lat": 53.222341,
+  "lon": 7.068982
+ },
+ {
+  "slug": "oldebroek",
+  "lat": 52.456736,
+  "lon": 5.951864
+ },
+ {
+  "slug": "oldenzaal",
+  "lat": 52.312365,
+  "lon": 6.930367
+ },
+ {
+  "slug": "ommen",
+  "lat": 52.525444,
+  "lon": 6.423076
+ },
+ {
+  "slug": "oost-gelre",
+  "lat": 51.988788,
+  "lon": 6.562867
+ },
+ {
+  "slug": "oosterhout",
+  "lat": 51.639109,
+  "lon": 4.86166
+ },
+ {
+  "slug": "ooststellingwerf",
+  "lat": 52.990859,
+  "lon": 6.304964
+ },
+ {
+  "slug": "oostzaan",
+  "lat": 52.438767,
+  "lon": 4.875362
+ },
+ {
+  "slug": "opmeer",
+  "lat": 52.713744,
+  "lon": 4.941
+ },
+ {
+  "slug": "opsterland",
+  "lat": 53.046801,
+  "lon": 6.095136
+ },
+ {
+  "slug": "oss",
+  "lat": 51.778354,
+  "lon": 5.532084
+ },
+ {
+  "slug": "overbetuwe",
+  "lat": 51.921961,
+  "lon": 5.786081
+ },
+ {
+  "slug": "peel-en-maas",
+  "lat": 51.330642,
+  "lon": 5.979364
+ },
+ {
+  "slug": "putten",
+  "lat": 52.261759,
+  "lon": 5.607529
+ },
+ {
+  "slug": "raalte",
+  "lat": 52.387433,
+  "lon": 6.307848
+ },
+ {
+  "slug": "reimerswaal",
+  "lat": 51.45003,
+  "lon": 4.033053
+ },
+ {
+  "slug": "renkum",
+  "lat": 51.991685,
+  "lon": 5.791692
+ },
+ {
+  "slug": "renswoude",
+  "lat": 52.073995,
+  "lon": 5.539346
+ },
+ {
+  "slug": "reusel-de-mierden",
+  "lat": 51.370997,
+  "lon": 5.146867
+ },
+ {
+  "slug": "rheden",
+  "lat": 52.031367,
+  "lon": 6.060504
+ },
+ {
+  "slug": "rhenen",
+  "lat": 51.961585,
+  "lon": 5.568057
+ },
+ {
+  "slug": "rijswijk",
+  "lat": 52.044626,
+  "lon": 4.318822
+ },
+ {
+  "slug": "roerdalen",
+  "lat": 51.145469,
+  "lon": 6.034391
+ },
+ {
+  "slug": "roermond",
+  "lat": 51.19784,
+  "lon": 5.985777
+ },
+ {
+  "slug": "rotterdam",
+  "lat": 51.922692,
+  "lon": 4.479156
+ },
+ {
+  "slug": "rozendaal",
+  "lat": 52.039475,
+  "lon": 5.963025
+ },
+ {
+  "slug": "s-hertogenbosch",
+  "lat": 51.686732,
+  "lon": 5.304102
+ },
+ {
+  "slug": "schagen",
+  "lat": 52.786166,
+  "lon": 4.800273
+ },
+ {
+  "slug": "schiedam",
+  "lat": 51.917997,
+  "lon": 4.40349
+ },
+ {
+  "slug": "schiermonnikoog",
+  "lat": 53.478284,
+  "lon": 6.161008
+ },
+ {
+  "slug": "schouwen-duiveland",
+  "lat": 51.653982,
+  "lon": 3.913864
+ },
+ {
+  "slug": "simpelveld",
+  "lat": 50.830812,
+  "lon": 5.984685
+ },
+ {
+  "slug": "sint-anthonis",
+  "lat": 51.626921,
+  "lon": 5.881676
+ },
+ {
+  "slug": "sint-michielsgestel",
+  "lat": 51.640202,
+  "lon": 5.346054
+ },
+ {
+  "slug": "sittard-geleen",
+  "lat": 51.009404,
+  "lon": 5.837606
+ },
+ {
+  "slug": "smallingerland",
+  "lat": 53.10369,
+  "lon": 6.09618
+ },
+ {
+  "slug": "soest",
+  "lat": 52.177141,
+  "lon": 5.294027
+ },
+ {
+  "slug": "someren",
+  "lat": 51.384967,
+  "lon": 5.712367
+ },
+ {
+  "slug": "son-en-breugel",
+  "lat": 51.51061,
+  "lon": 5.49226
+ },
+ {
+  "slug": "stadskanaal",
+  "lat": 52.99624,
+  "lon": 7.001435
+ },
+ {
+  "slug": "staphorst",
+  "lat": 52.644209,
+  "lon": 6.210827
+ },
+ {
+  "slug": "stede-broec",
+  "lat": 52.696363,
+  "lon": 5.234978
+ },
+ {
+  "slug": "steenwijkerland",
+  "lat": 52.748536,
+  "lon": 6.022751
+ },
+ {
+  "slug": "stein",
+  "lat": 50.973214,
+  "lon": 5.760682
+ },
+ {
+  "slug": "stichtse-vecht",
+  "lat": 52.14513,
+  "lon": 5.033409
+ },
+ {
+  "slug": "terschelling",
+  "lat": 53.333906,
+  "lon": 5.351491
+ },
+ {
+  "slug": "texel",
+  "lat": 53.076785,
+  "lon": 4.905757
+ },
+ {
+  "slug": "teylingen",
+  "lat": 52.217394,
+  "lon": 4.511393
+ },
+ {
+  "slug": "tilburg",
+  "lat": 51.559871,
+  "lon": 5.086755
+ },
+ {
+  "slug": "twenterand",
+  "lat": 52.439304,
+  "lon": 6.635428
+ },
+ {
+  "slug": "tytsjerksteradiel",
+  "lat": 53.205121,
+  "lon": 5.973447
+ },
+ {
+  "slug": "uitgeest",
+  "lat": 52.530323,
+  "lon": 4.709037
+ },
+ {
+  "slug": "urk",
+  "lat": 52.665452,
+  "lon": 5.598789
+ },
+ {
+  "slug": "utrecht",
+  "lat": 52.084192,
+  "lon": 5.098803
+ },
+ {
+  "slug": "utrechtse-heuvelrug",
+  "lat": 52.052203,
+  "lon": 5.282495
+ },
+ {
+  "slug": "veendam",
+  "lat": 53.104226,
+  "lon": 6.877507
+ },
+ {
+  "slug": "veenendaal",
+  "lat": 52.023619,
+  "lon": 5.557666
+ },
+ {
+  "slug": "veldhoven",
+  "lat": 51.420818,
+  "lon": 5.40487
+ },
+ {
+  "slug": "velsen",
+  "lat": 52.45191,
+  "lon": 4.603891
+ },
+ {
+  "slug": "venlo",
+  "lat": 51.367924,
+  "lon": 6.165778
+ },
+ {
+  "slug": "venray",
+  "lat": 51.529006,
+  "lon": 5.976137
+ },
+ {
+  "slug": "vijfheerenlanden",
+  "lat": 51.930205,
+  "lon": 5.049523
+ },
+ {
+  "slug": "vlaardingen",
+  "lat": 51.908269,
+  "lon": 4.340947
+ },
+ {
+  "slug": "vlissingen",
+  "lat": 51.448289,
+  "lon": 3.56953
+ },
+ {
+  "slug": "voerendaal",
+  "lat": 50.872259,
+  "lon": 5.913756
+ },
+ {
+  "slug": "voorne-aan-zee",
+  "lat": 51.863215,
+  "lon": 4.086982
+ },
+ {
+  "slug": "voorschoten",
+  "lat": 52.125722,
+  "lon": 4.441017
+ },
+ {
+  "slug": "voorst",
+  "lat": 52.236547,
+  "lon": 6.109803
+ },
+ {
+  "slug": "vught",
+  "lat": 51.651181,
+  "lon": 5.2368
+ },
+ {
+  "slug": "waadhoeke",
+  "lat": 53.207213,
+  "lon": 5.655568
+ },
+ {
+  "slug": "waalre",
+  "lat": 51.385673,
+  "lon": 5.466116
+ },
+ {
+  "slug": "waalwijk",
+  "lat": 51.69203,
+  "lon": 5.0651
+ },
+ {
+  "slug": "waddinxveen",
+  "lat": 52.043193,
+  "lon": 4.657899
+ },
+ {
+  "slug": "wageningen",
+  "lat": 51.966302,
+  "lon": 5.666281
+ },
+ {
+  "slug": "wassenaar",
+  "lat": 52.143611,
+  "lon": 4.370967
+ },
+ {
+  "slug": "waterland",
+  "lat": 52.443508,
+  "lon": 5.05811
+ },
+ {
+  "slug": "weesp",
+  "lat": 52.306509,
+  "lon": 5.042781
+ },
+ {
+  "slug": "west-betuwe",
+  "lat": 51.869705,
+  "lon": 5.194137
+ },
+ {
+  "slug": "west-maas-en-waal",
+  "lat": 51.883737,
+  "lon": 5.517142
+ },
+ {
+  "slug": "westerkwartier",
+  "lat": 53.214256,
+  "lon": 6.345981
+ },
+ {
+  "slug": "westerveld",
+  "lat": 52.82847,
+  "lon": 6.311222
+ },
+ {
+  "slug": "westervoort",
+  "lat": 51.959756,
+  "lon": 5.968266
+ },
+ {
+  "slug": "westland",
+  "lat": 52.001404,
+  "lon": 4.201909
+ },
+ {
+  "slug": "weststellingwerf",
+  "lat": 52.871918,
+  "lon": 6.008674
+ },
+ {
+  "slug": "westvoorne",
+  "lat": 51.874471,
+  "lon": 4.064437
+ },
+ {
+  "slug": "wierden",
+  "lat": 52.207891,
+  "lon": 5.140684
+ },
+ {
+  "slug": "wijchen",
+  "lat": 51.820253,
+  "lon": 5.69609
+ },
+ {
+  "slug": "wijdemeren",
+  "lat": 52.2054,
+  "lon": 5.1424
+ },
+ {
+  "slug": "wijk-bij-duurstede",
+  "lat": 51.975534,
+  "lon": 5.341231
+ },
+ {
+  "slug": "winterswijk",
+  "lat": 51.968021,
+  "lon": 6.737872
+ },
+ {
+  "slug": "woensdrecht",
+  "lat": 51.410669,
+  "lon": 4.327761
+ },
+ {
+  "slug": "wormerland",
+  "lat": 52.505611,
+  "lon": 4.859413
+ },
+ {
+  "slug": "zaanstad",
+  "lat": 52.438357,
+  "lon": 4.814592
+ },
+ {
+  "slug": "zaltbommel",
+  "lat": 51.799233,
+  "lon": 5.256028
+ },
+ {
+  "slug": "zandvoort",
+  "lat": 52.372638,
+  "lon": 4.528875
+ },
+ {
+  "slug": "zeewolde",
+  "lat": 52.331128,
+  "lon": 5.540495
+ },
+ {
+  "slug": "zeist",
+  "lat": 52.090601,
+  "lon": 5.233253
+ },
+ {
+  "slug": "zevenaar",
+  "lat": 51.927908,
+  "lon": 6.077526
+ },
+ {
+  "slug": "zoetermeer",
+  "lat": 52.062253,
+  "lon": 4.490122
+ },
+ {
+  "slug": "zuidplas",
+  "lat": 51.967769,
+  "lon": 4.616696
+ },
+ {
+  "slug": "zundert",
+  "lat": 51.472975,
+  "lon": 4.664495
+ },
+ {
+  "slug": "zutphen",
+  "lat": 52.139693,
+  "lon": 6.194772
+ },
+ {
+  "slug": "zwartewaterland",
+  "lat": 52.592158,
+  "lon": 6.095827
+ },
+ {
+  "slug": "zwolle",
+  "lat": 52.511331,
+  "lon": 6.092878
+ }
+]
